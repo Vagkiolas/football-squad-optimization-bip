@@ -1,0 +1,58 @@
+4-2-3-1 Formation (Selected Players Only):
+Initial Objective Value: 73.607
+Selected Players:
+Player 1
+Player 3
+Player 4
+Player 9
+Player 12
+Player 16
+Player 21
+Player 27
+Player 28
+Player 36
+Player 39
+
+Objective Value without Player 1: 73.428
+Impact of absence of Player 1: 0.17900000000000205
+Player 1 is replaced by Player(s): [2]
+
+Objective Value without Player 3: 73.25
+Impact of absence of Player 3: 0.3569999999999993
+Player 3 is replaced by Player(s): [5]
+
+Objective Value without Player 4: 73.53899999999999
+Impact of absence of Player 4: 0.06800000000001205
+Player 4 is replaced by Player(s): [5]
+
+Objective Value without Player 9: 73.206
+Impact of absence of Player 9: 0.40099999999999625
+Player 9 is replaced by Player(s): [10]
+
+Objective Value without Player 12: 73.40899999999999
+Impact of absence of Player 12: 0.1980000000000075
+Player 12 is replaced by Player(s): [13]
+
+Objective Value without Player 16: 73.40700000000001
+Impact of absence of Player 16: 0.19999999999998863
+Player 16 is replaced by Player(s): [15]
+
+Objective Value without Player 21: 73.53399999999999
+Impact of absence of Player 21: 0.0730000000000075
+Player 21 is replaced by Player(s): [20, 24]
+
+Objective Value without Player 27: 73.539
+Impact of absence of Player 27: 0.06799999999999784
+Player 27 is replaced by Player(s): [20, 25, 29, 34]
+
+Objective Value without Player 28: 73.607
+Impact of absence of Player 28: 0.0
+No player replaced Player 28
+
+Objective Value without Player 36: 73.607
+Impact of absence of Player 36: 0.0
+No player replaced Player 36
+
+Objective Value without Player 39: 73.522
+Impact of absence of Player 39: 0.08499999999999375
+Player 39 is replaced by Player(s): [20, 25, 29, 34, 42]

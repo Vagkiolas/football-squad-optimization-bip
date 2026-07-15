@@ -1,0 +1,13 @@
+Optimal lineup for 4-2-3-1 formation:
+Objective Value: 73.607
+Player 1 = 1.0
+Player 3 = 1.0
+Player 4 = 1.0
+Player 9 = 1.0
+Player 12 = 1.0
+Player 16 = 1.0
+Player 21 = 1.0
+Player 27 = 1.0
+Player 28 = 1.0
+Player 36 = 1.0
+Player 39 = 1.0

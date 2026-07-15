@@ -1,0 +1,13 @@
+Optimal lineup for 3-5-2 formation:
+Objective Value: 72.54899999999999
+Player 1 = 1.0
+Player 3 = 1.0
+Player 4 = 1.0
+Player 5 = 1.0
+Player 9 = 1.0
+Player 12 = 1.0
+Player 18 = 1.0
+Player 20 = 1.0
+Player 21 = 1.0
+Player 39 = 1.0
+Player 42 = 1.0
