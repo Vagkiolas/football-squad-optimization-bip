@@ -3,6 +3,8 @@ Binary Integer Programming model in Python/Gurobi to find the optimal football l
 
 Optimal Football Squad Selection via Binary Integer Programming (BIP)
 
+![football-squad-optimization-bip](image.png)
+
 Project Overview
 This repository contains a mathematical optimization model designed to determine the optimal starting eleven for a professional football team. The project frames squad selection not just as a tactical choice, but as a complex Operations Research problem.
 
